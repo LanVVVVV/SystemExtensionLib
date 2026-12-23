@@ -4,7 +4,7 @@
     <TargetFramework>net481</TargetFramework>
     <LangVersion>14.0</LangVersion>
     <Nullable>enable</Nullable>
-    <Version>1.2.2.0</Version>
+    <Version>1.2.2.1</Version>
     <Authors>LanFengVVV</Authors>
     <Company>LanFengVVV </Company>
     <Description>MBM.ModLoader mod for Monster Black Market — A library mod that provides ExtensionSystem APIs and shared utilities for other mods.</Description>

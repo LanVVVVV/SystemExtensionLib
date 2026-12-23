@@ -1,6 +1,7 @@
 ﻿#pragma warning disable CS1591
 
 using MBM.ModLoader.Core;
+using SystemExtensionLib.Patches;
 using SystemExtensionLib.Systems;
 using SystemExtensionLib.Tools;
 using UnityEngine;
@@ -14,6 +15,8 @@ public static class ModEntry
     public static void Load()
     {
         ConfigSystem.Initialize();
+
+        SeqObjectPoolManagerPatch.AfterGameInitialized += () => ExtendedHotKeySystem.Initialize();
 
         Loader.OnAllModsLoaded += () => Localization.OnLanguageChanged += OnLanguageChanged;
 
